@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geoffrey Willis | Computer Science Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav aria-label="Primary Navigation">
+      <a href="#top" class="brand">Geoffrey Willis</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Introduction -->
+    <section class="intro">
+      <h1>Geoffrey Willis</h1>
+      <p class="subtitle">B.S. in Computer Science &bull; UMBC (Expected May 2028)</p>
+      <p>
+        Computer Science undergraduate and part-time Systems Administrator at the University of
+        Maryland, Baltimore County (UMBC), focused on systems programming, Linux infrastructure, and
+        cloud software engineering.
+      </p>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I study Computer Science at UMBC and work part-time as a campus Systems Administrator,
+        building Linux client-imaging tools and network automation services. Previously, I spent two
+        years as an Engineering Intern at Potomac Photonics Inc., developing CNC toolpaths, 3D CAD
+        models, and production laser engraving programs.
+      </p>
+      <p>
+        I am seeking Summer 2027 software or systems engineering internships where I can build
+        reliable backend services, operating system tooling, or cloud infrastructure.
+      </p>
+      <p>
+        <strong>Skills:</strong> C, C++, Python, Java, JavaScript, HTML/CSS, Bash, Linux
+        Administration, QEMU/KVM, Docker, AWS (Lambda, DynamoDB, API Gateway), Git, Fusion 360.
+      </p>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects">
+      <h2>Featured Projects</h2>
+
+      <article class="project">
+        <h3>Weather &amp; Commute Alert Dispatcher</h3>
+        <p>
+          Serverless web application that checks real-time forecast data along a daily commute
+          route and sends weather alerts before departure.
+        </p>
+        <ul>
+          <li><strong>Tools &amp; Languages:</strong> Python, AWS Lambda, DynamoDB, API Gateway, Open-Meteo API, Google Maps Geocoding API, HTML, JavaScript</li>
+          <li><strong>Work &amp; Role:</strong> Sole developer; built Lambda handlers to geocode routes, evaluate precipitation and temperature thresholds, store user settings in DynamoDB, and serve the browser interface.</li>
+        </ul>
+        <p><a href="https://github.com/GW1000/weatherapp" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+      </article>
+
+      <article class="project">
+        <h3>Network Client Imaging &amp; Provisioning Suite (UMBC)</h3>
+        <p>
+          Internal Linux provisioning service and CLI tool built to automate block-level NVMe disk
+          capture and workstation deployment across campus labs.
+        </p>
+        <ul>
+          <li><strong>Tools &amp; Languages:</strong> Python, Bash, Linux (<code>sfdisk</code>, <code>dd</code>, NFS, <code>sysctl</code>) </li>
+          <li><strong>Work &amp; Role:</strong> Systems Administrator; built an SSL/TLS XML-RPC server with a <code>readline</code> tab-completing CLI, automated disk imaging over NFS.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Resume -->
+    <section id="resume">
+      <h2>Resume</h2>
+      <p>
+        <a href="assets/Geoffrey_Willis_Resume.pdf" target="_blank" rel="noopener noreferrer">
+          Download Resume (PDF)
+        </a>
+      </p>
+      <ul>
+        <li><strong>UMBC</strong>: B.S. in Computer Science (Expected May 2028)</li>
+        <li><strong>Systems Administrator (Part-Time), UMBC</strong> (May 2024 &ndash; Present): Python/Bash provisioning tools, troubleshooting servers related to: printing, storage, and research, and Linux disk-imaging workflows.</li>
+        <li><strong>Engineering Intern, Potomac Photonics Inc.</strong> (May 2022 &ndash; 2024): G-code CNC programming, 3D CAD modeling, and production laser engraving systems.</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:gwillis2@umbc.edu">gwillis2@umbc.edu</a></li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/GW1000" target="_blank" rel="noopener noreferrer">github.com/GW1000</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/geoffrey-willis" target="_blank" rel="noopener noreferrer">linkedin.com/in/geoffrey-willis</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Geoffrey Willis</p>
+  </footer>
+</body>
+</html>
